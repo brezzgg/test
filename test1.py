@@ -43,7 +43,7 @@ def battle(first: Warrior, second: Enemy):
     else:
         print(f"The {second.name} is faster than {first.name}")
 
-warrior = Warrior("Victor", 100, 50, 10)
+warrior = Warrior("Shojun", 100, 50, 10)
 print(f"{warrior.name}'s initial health: {warrior.health}")
 print(f"{warrior.name}'s initial damage: {warrior.damage}")
 print(f"{warrior.name}'s initial speed: {warrior.speed}")
